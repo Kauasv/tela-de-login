@@ -1,0 +1,133 @@
+
+/* fonte Arimo Gooogle fonts  */
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+} 
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('background3.gif');
+    background-size: cover;
+    background-position: center;
+    font-family: "Arimo", sans-serif;
+}
+.conteiner{
+    width: 470px;
+    padding: 50px 40px;
+    background: rgba(0, 0, 0, 0.466);
+    border-radius: 10px;
+    color: #fff;
+    box-shadow: 0 1px 20px rgba(255, 255, 255, 0.575);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.conteiner h1{
+    font-family: "Arimo", sans-serif;
+    text-align: center;
+    position: initial;
+    font-size: 30px ;
+}
+
+
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+.input-box input{
+    width: 90%;
+    height: 90%;
+    background-color: #000000;
+    border: none;
+    border-radius: 40px;
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px; 
+}
+.input-box input:focus{
+    border-color: #0099ff; /* Muda a cor da borda */
+    box-shadow: 0 0 8px rgba(0, 68, 255, 0.637); /* Adiciona sombra */
+    outline: none;
+}
+.input-box i{
+    /* text-align: left; */
+    left: 100%;
+    top: 50%;
+    width: 10%;
+    height: 10%;
+    color: #fff;
+    padding: 20px 45px 20px 20px; ;
+}
+
+
+.remember-forgot{
+    display: flex;
+    padding: 40px 10px;
+    position: relative;
+    justify-content: space-between;
+    align-items: center; 
+} 
+.remember-forgot label{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+.remember-forgot label input{
+    margin-right: 5px;
+}
+.remember-forgot a{
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.bnt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bnt button{
+    width: 50%;
+    height: 30px;
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.541);
+    border-radius: 40px;
+    outline: none;
+    font-size: 16px;
+    color: #000000;
+    cursor: pointer;
+}
+
+.bnt button:hover{
+    background-color: #111111;
+    color: #ffffff;
+    box-shadow: 0 5px 20px rgba(8, 0, 255, 0.973);
+}
+.register-link{
+    text-align: initial;
+    margin-top: 20px;
+
+}
+
+.footer{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+    padding: 10px 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+}
